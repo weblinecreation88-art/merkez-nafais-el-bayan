@@ -40,8 +40,8 @@
   --shadow-md: 0 12px 32px rgba(4, 53, 32, 0.11);
   --shadow-lg: 0 22px 52px rgba(4, 53, 32, 0.16);
 
-  /* Rythme vertical des sections, fluide selon la largeur d'ecran */
-  --section-gap: clamp(64px, 9vw, 130px);
+  /* Rythme vertical des sections, fluide et équilibré selon la largeur d'écran */
+  --section-gap: clamp(48px, 6vw, 84px);
 }
 
 @media (max-width: 992px) {

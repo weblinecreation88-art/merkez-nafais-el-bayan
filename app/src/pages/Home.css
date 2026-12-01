@@ -65,13 +65,11 @@
   padding-block: var(--section-gap);
 }
 
-/* Les blocs colorés reçoivent en plus une marge extérieure : le padding
-   seul est peint dans la couleur du bloc et ne produit donc aucune
-   respiration blanche entre deux sections. La marge, elle, laisse
-   apparaître le fond de page. */
+/* Les blocs colorés reçoivent une marge extérieure équilibrée pour laisser
+   respirer le fond parchemin sans créer de grands vides. */
 .aere-section-colored {
-  padding-block: calc(var(--section-gap) + 30px);
-  margin-block: clamp(40px, 6vw, 90px);
+  padding-block: clamp(56px, 7vw, 96px);
+  margin-block: clamp(28px, 4vw, 52px);
 }
 
 /* Le hero et le dernier bloc sont collés aux extrémités de la page :
@@ -542,9 +540,20 @@
 /* =========================================================
    13. Appel à l'action final
    ========================================================= */
+.tous-supports {
+  padding-bottom: calc(var(--divider-height) + clamp(40px, 5vw, 68px));
+}
+
+.supports-mockup {
+  margin-top: 1.75rem !important;
+  margin-bottom: 2rem !important;
+}
+
 .supports-mockup img {
   width: 100%;
-  max-width: 760px;
+  max-width: 620px;
+  display: block;
+  margin-inline: auto;
 }
 
 .support-note {
