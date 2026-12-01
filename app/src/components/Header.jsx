@@ -94,12 +94,12 @@ const Header = () => {
       {/* Navigation principale */}
       <div className="nav-container container">
         <div className="logo">
-          <Link to="/" aria-label="Merkez Nafaïs El Bayan — accueil">
+          <Link to="/" aria-label="Merkez Nafaïs El Bayan — accueil" className="logo-link">
             <img
-              src="/cropped-WhatsApp_Image_2024-05-31_a_18.16.47_218c9fca-removebg-preview_dh2kld.png"
+              src="/logo-merkez.png"
               alt="Merkez Nafaïs El Bayan"
-              width="220"
-              height="73"
+              width="66"
+              height="72"
             />
           </Link>
         </div>

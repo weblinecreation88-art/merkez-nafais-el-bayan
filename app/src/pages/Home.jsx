@@ -12,7 +12,7 @@ const SCHEMA_ORGANISME = {
   description:
     "Institut en ligne d'apprentissage du Coran, de la langue arabe et des sciences religieuses, basé au Caire.",
   url: 'https://merkez-nafais-el-bayan.fr',
-  logo: 'https://merkez-nafais-el-bayan.fr/cropped-WhatsApp_Image_2024-05-31_a_18.16.47_218c9fca-removebg-preview_dh2kld.png',
+  logo: 'https://merkez-nafais-el-bayan.fr/logo-merkez-og.jpg',
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'Le Caire',
@@ -84,9 +84,7 @@ const Home = () => {
 
       {/* ---------- 1. Hero ---------- */}
       <section className="hero-identique">
-        <div className="section-bg fill" aria-hidden="true">
-          <img src="/bg-hero.png" className="bg" alt="" />
-        </div>
+        <div className="section-bg fill" aria-hidden="true" />
 
         <div className="section-content relative">
           <div className="hero-inner text-center">
@@ -194,13 +192,7 @@ const Home = () => {
 
       {/* ---------- 5. Notre mission ---------- */}
       <section className="notre-mission aere-section-colored">
-        <div className="section-bg fill" aria-hidden="true">
-          <img
-            src="/6289f19ce461d386e083603e_purple-gradient_k4qarj.png"
-            className="bg"
-            alt=""
-          />
-        </div>
+        <div className="section-bg fill" aria-hidden="true" />
 
         <div className="section-content relative text-white container text-center">
           <h2>Notre mission au centre</h2>
@@ -361,13 +353,7 @@ const Home = () => {
 
       {/* ---------- 9. Une équipe compétente ---------- */}
       <section className="equipe-competente aere-section-colored">
-        <div className="section-bg fill" aria-hidden="true">
-          <img
-            src="/6289f19ce461d386e083603e_purple-gradient_k4qarj.png"
-            className="bg"
-            alt=""
-          />
-        </div>
+        <div className="section-bg fill" aria-hidden="true" />
         <div className="section-content relative text-white container text-center">
           <h2>Une équipe compétente</h2>
           <div className="intro-text mt-5">
@@ -524,13 +510,7 @@ const Home = () => {
 
       {/* ---------- 13. Appel à l'action final ---------- */}
       <section className="tous-supports aere-section-colored">
-        <div className="section-bg fill" aria-hidden="true">
-          <img
-            src="/6289f19ce461d386e083603e_purple-gradient_k4qarj.png"
-            className="bg"
-            alt=""
-          />
-        </div>
+        <div className="section-bg fill" aria-hidden="true" />
         <div className="section-content relative container text-center text-white">
           <h2>Sur tous les supports</h2>
           <p className="mt-4 lead-white">

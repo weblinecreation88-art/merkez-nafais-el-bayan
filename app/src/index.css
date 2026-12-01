@@ -4,17 +4,25 @@
    1. Jetons de conception (design tokens)
    ========================================================= */
 :root {
-  --primary-color: #5d2280;
-  --primary-dark: #46195f;
-  --secondary-color: #994289;
-  --accent-color: #d4b856;
+  /* Palette artistique issue du nouveau logo : Émeraude impérial, Or antique & Parchemin ivoire */
+  --primary-color: #065232;
+  --primary-dark: #033520;
+  --secondary-color: #0e6b43;
+  --accent-color: #c9982b;
+  --accent-light: #e8c66b;
+  --accent-soft: rgba(201, 152, 43, 0.14);
 
-  --bg-color: #fcfcfc;
-  --bg-alt: #f7f4fa;
-  --text-color: #2c2c2c;
-  --light-text: #5a5a5a;
+  --bg-color: #fbf9f3;
+  --bg-alt: #f3eee0;
+  --text-color: #1f2622;
+  --light-text: #4e5953;
   --white: #ffffff;
-  --border-color: #e6e2ea;
+  --border-color: #e4dcc6;
+
+  /* Dégradé émeraude profond & motif géométrique oriental subtil en filigrane or */
+  --emerald-gradient: linear-gradient(135deg, #033520 0%, #065232 52%, #0c6941 100%);
+  --gold-gradient: linear-gradient(135deg, #b8861d 0%, #d9ad42 50%, #f0d27a 100%);
+  --islamic-pattern: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23e8c66b' stroke-opacity='0.11' stroke-width='1'%3E%3Cpath d='M32 4 L40 24 L60 32 L40 40 L32 60 L24 40 L4 32 L24 24 Z'/%3E%3Ccircle cx='32' cy='32' r='10'/%3E%3Cpath d='M0 0 L12 12 M64 0 L52 12 M0 64 L12 52 M64 64 L52 52'/%3E%3C/g%3E%3C/svg%3E");
 
   --font-body: 'Lato', sans-serif;
   --font-heading: 'Cormorant Garamond', serif;
@@ -22,15 +30,15 @@
   --font-arabic: 'Amiri', 'Scheherazade New', serif;
 
   /* Hauteur de l'en-tete fixe (bandeau + barre de navigation) */
-  --header-height: 124px;
+  --header-height: 126px;
 
   --radius-sm: 10px;
   --radius-md: 18px;
   --radius-lg: 28px;
 
-  --shadow-sm: 0 4px 16px rgba(46, 16, 101, 0.07);
-  --shadow-md: 0 12px 32px rgba(46, 16, 101, 0.10);
-  --shadow-lg: 0 20px 50px rgba(46, 16, 101, 0.13);
+  --shadow-sm: 0 4px 18px rgba(4, 53, 32, 0.06);
+  --shadow-md: 0 12px 32px rgba(4, 53, 32, 0.11);
+  --shadow-lg: 0 22px 52px rgba(4, 53, 32, 0.16);
 
   /* Rythme vertical des sections, fluide selon la largeur d'ecran */
   --section-gap: clamp(64px, 9vw, 130px);
@@ -148,11 +156,27 @@ a:hover { color: var(--secondary-color); }
 
 /* En-tete de page reutilisable (toutes les pages sauf l'accueil) */
 .page-header {
-  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  position: relative;
+  background-color: var(--primary-dark);
+  background-image: var(--islamic-pattern), var(--emerald-gradient);
+  background-size: 64px 64px, cover;
   color: var(--white);
-  padding: clamp(48px, 7vw, 80px) 0;
+  padding: clamp(52px, 7vw, 88px) 0;
   text-align: center;
   margin-bottom: var(--section-gap);
+  border-bottom: 3px solid var(--accent-color);
+  overflow: hidden;
+}
+
+.page-header::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 3px;
+  background: var(--gold-gradient);
 }
 
 .page-header h1,
@@ -245,17 +269,17 @@ a:hover { color: var(--secondary-color); }
   color: var(--white);
 }
 
-/* Variante posee sur un fond violet ou sombre */
+/* Variante posee sur un fond emeraude ou sombre */
 .btn-secondary {
-  background-color: transparent;
-  border-color: var(--white);
+  background-color: rgba(201, 152, 43, 0.14);
+  border-color: var(--accent-light);
   color: var(--white);
 }
 
 .btn-secondary:hover {
-  background-color: var(--white);
-  border-color: var(--white);
-  color: var(--primary-color);
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+  color: #16221b;
 }
 
 /* Groupes de boutons : passent en colonne sur mobile au lieu de deborder */
@@ -306,6 +330,7 @@ a:hover { color: var(--secondary-color); }
 .level-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-md);
+  border-color: rgba(201, 152, 43, 0.55);
 }
 
 .card h3,

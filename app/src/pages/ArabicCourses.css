@@ -1,5 +1,7 @@
 .arabic-header {
-  background: linear-gradient(135deg, #4a1d68, #8b3a7d);
+  background-color: var(--primary-dark);
+  background-image: var(--islamic-pattern), linear-gradient(135deg, #033822, #0d6941);
+  background-size: 64px 64px, cover;
 }
 
 .curriculum-block {

@@ -3,7 +3,9 @@
    (.page-header, .grid, .card sont definis dans index.css)
    ========================================================= */
 .contact-header {
-  background: linear-gradient(135deg, #2e1065, #5d2280);
+  background-color: var(--primary-dark);
+  background-image: var(--islamic-pattern), linear-gradient(135deg, #033520, #065232);
+  background-size: 64px 64px, cover;
 }
 
 .section-intro {

@@ -6,8 +6,10 @@
   left: 0;
   width: 100%;
   z-index: 1000;
-  background-color: var(--white);
-  box-shadow: 0 2px 20px rgba(46, 16, 101, 0.09);
+  background-color: rgba(251, 249, 243, 0.97);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(201, 152, 43, 0.35);
+  box-shadow: 0 4px 24px rgba(4, 53, 32, 0.08);
   transition: transform 0.35s ease;
 }
 
@@ -46,8 +48,12 @@
   overflow: hidden;
   display: flex;
   align-items: center;
-  background: rgba(46, 16, 101, 0.94);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  background: linear-gradient(90deg, #033520 0%, #065232 50%, #033520 100%);
+  border-bottom: 1.5px solid rgba(201, 152, 43, 0.55);
+}
+
+.top-bar .marquee strong {
+  color: var(--accent-light);
 }
 
 .top-bar .marquee {
@@ -94,13 +100,25 @@
   justify-content: space-between;
   align-items: center;
   gap: 16px;
-  height: 80px;
+  height: 82px;
+}
+
+.logo-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 0;
 }
 
 .logo img {
-  height: 73px;
+  height: 70px;
   width: auto;
   display: block;
+  filter: drop-shadow(0 2px 6px rgba(4, 53, 32, 0.14));
+  transition: transform 0.25s ease;
+}
+
+.logo-link:hover img {
+  transform: scale(1.04);
 }
 
 .main-nav ul {
@@ -130,7 +148,7 @@
   height: 2px;
   bottom: 0;
   left: 0;
-  background-color: currentColor;
+  background: var(--gold-gradient);
   transition: width 0.3s ease;
 }
 
@@ -211,9 +229,9 @@
   width: 100%;
   max-height: calc(100vh - var(--header-height));
   overflow-y: auto;
-  background: #ffffff;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
-  border-top: 1px solid var(--border-color);
+  background: var(--bg-color);
+  box-shadow: 0 20px 40px rgba(4, 53, 32, 0.14);
+  border-top: 1px solid rgba(201, 152, 43, 0.35);
   padding: 8px 20px 24px;
 }
 
@@ -309,12 +327,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  border: none;
+  border: 2px solid var(--accent-light);
   border-radius: 50%;
   background: var(--primary-color);
   color: #fff;
   cursor: pointer;
-  box-shadow: 0 6px 20px rgba(46, 16, 101, 0.3);
+  box-shadow: 0 6px 20px rgba(4, 53, 32, 0.32);
   opacity: 0;
   visibility: hidden;
   transform: translateY(12px);

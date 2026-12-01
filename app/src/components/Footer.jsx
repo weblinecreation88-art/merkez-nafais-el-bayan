@@ -4,13 +4,7 @@ import './Footer.css';
 const Footer = () => {
   return (
     <footer className="footer">
-      <div className="section-bg fill" aria-hidden="true">
-        <img
-          src="/6289f19ce461d386e083603e_purple-gradient_k4qarj.png"
-          className="bg"
-          alt=""
-        />
-      </div>
+      <div className="section-bg fill" aria-hidden="true" />
 
       <div className="container footer-grid">
         <div className="footer-col footer-col--about">

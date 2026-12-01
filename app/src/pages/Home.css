@@ -81,7 +81,13 @@
 }
 
 .purple-bg {
-  background-color: var(--secondary-color);
+  background-color: var(--primary-color);
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(232, 198, 107, 0.16), transparent 70%),
+    var(--islamic-pattern),
+    var(--emerald-gradient);
+  background-size: cover, 64px 64px, cover;
+  border: 1.5px solid rgba(201, 152, 43, 0.45);
 }
 
 .pill-card {
@@ -131,8 +137,20 @@
   object-position: 58% 37%;
 }
 
-/* Voile sombre : sans lui, le texte blanc passe sur les zones claires
-   du dégradé et devient illisible (contraste insuffisant). */
+/* Fond artistique émeraude impérial, halo doré (rappelant l'éclat du logo)
+   et motif géométrique oriental en filigrane. */
+.hero-identique .section-bg.fill,
+.notre-mission .section-bg.fill,
+.equipe-competente .section-bg.fill,
+.tous-supports .section-bg.fill {
+  background-color: var(--primary-dark);
+  background-image:
+    radial-gradient(ellipse 70% 55% at 50% 35%, rgba(232, 198, 107, 0.22), transparent 68%),
+    var(--islamic-pattern),
+    linear-gradient(155deg, #022a19 0%, #065232 48%, #0a633d 100%);
+  background-size: cover, 64px 64px, cover;
+}
+
 .hero-identique .section-bg.fill::after,
 .notre-mission .section-bg.fill::after,
 .equipe-competente .section-bg.fill::after,
@@ -140,7 +158,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(30, 8, 52, 0.55), rgba(30, 8, 52, 0.4));
+  background: linear-gradient(180deg, rgba(2, 30, 18, 0.26), rgba(2, 30, 18, 0.18));
 }
 
 .section-content.relative {
@@ -160,9 +178,9 @@
 .hero-cheikh {
   font-family: var(--font-heading);
   font-size: clamp(1.3rem, 3.2vw, 2rem);
-  color: var(--white);
+  color: var(--accent-light);
   margin-bottom: 1.75rem;
-  opacity: 0.95;
+  opacity: 0.98;
 }
 
 .hero-cheikh [lang='ar'] {
@@ -186,6 +204,21 @@
   font-size: 15px;
 }
 
+/* Bouton principal doré dans le hero émeraude pour un contraste royal */
+.hero-identique .btn:not(.btn-secondary) {
+  background: var(--gold-gradient);
+  border-color: var(--accent-light);
+  color: #0b2418;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+}
+
+.hero-identique .btn:not(.btn-secondary):hover {
+  filter: brightness(1.06);
+  color: #071910;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+}
+
 /* Bandeau de réassurance sous les boutons du hero */
 .hero-reassurance {
   list-style: none;
@@ -207,7 +240,8 @@
 }
 
 .hero-reassurance li::before {
-  content: '✓';
+  content: '✦';
+  color: var(--accent-light);
   font-weight: 700;
 }
 
@@ -266,10 +300,12 @@
   flex-direction: column;
   align-items: center;
   background: var(--white);
+  border: 1px solid var(--border-color);
+  border-top: 3px solid var(--accent-color);
   border-radius: var(--radius-md);
   padding: 32px 24px 28px;
   box-shadow: var(--shadow-md);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
   color: inherit;
   height: 100%;
 }
@@ -277,6 +313,7 @@
 .overlap-card:hover {
   transform: translateY(-8px);
   box-shadow: var(--shadow-lg);
+  border-color: var(--accent-color);
   color: inherit;
 }
 
@@ -353,15 +390,15 @@
 }
 
 .mission-item {
-  background: rgba(255, 255, 255, 0.10);
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(251, 249, 243, 0.08);
+  border: 1px solid rgba(232, 198, 107, 0.30);
   border-radius: var(--radius-md);
   padding: clamp(24px, 3vw, 34px);
   backdrop-filter: blur(4px);
 }
 
 .mission-item h3 {
-  color: var(--white);
+  color: var(--accent-light);
   font-size: 1.5rem;
   margin-bottom: 0.75rem;
 }
@@ -378,7 +415,12 @@
 .merkez-propose,
 .avec-merkez {
   position: relative;
-  background: linear-gradient(160deg, #6f4f96, #4a1d68);
+  background-color: var(--primary-dark);
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(232, 198, 107, 0.15), transparent 65%),
+    var(--islamic-pattern),
+    linear-gradient(160deg, #05472b 0%, #033520 100%);
+  background-size: cover, 64px 64px, cover;
 }
 
 .propose-grid {

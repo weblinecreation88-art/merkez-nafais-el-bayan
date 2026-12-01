@@ -1,5 +1,7 @@
 .religion-header {
-  background: linear-gradient(135deg, #3d1657, #6e3288);
+  background-color: var(--primary-dark);
+  background-image: var(--islamic-pattern), linear-gradient(135deg, #043922, #0c623d);
+  background-size: 64px 64px, cover;
 }
 
 .bonus-note {

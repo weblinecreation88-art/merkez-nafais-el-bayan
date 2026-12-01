@@ -1,5 +1,7 @@
 .nursery-header {
-  background: linear-gradient(135deg, #7b3f9d, #b06aa6);
+  background-color: var(--primary-color);
+  background-image: var(--islamic-pattern), linear-gradient(135deg, #0b5d3a, #197c52);
+  background-size: 64px 64px, cover;
 }
 
 .header-tagline {
